@@ -10,7 +10,7 @@ These are **illustrative product mockups**, composed from the Hollowmere art bun
 
 ![Mock Visual Novel scene with Mara, Tavi, and the hooded passenger](https://raw.githubusercontent.com/guswadsworth12/Lost-Tale-Engine/master/screenshots/hollowmere-visual-novel-mock.jpg)
 
-The opening uses the night platform, the three seeded character sprites, Mara’s first line, and the collapsible Visual Novel controls. Rowan is the player character.
+The opening uses the night platform, the three seeded character sprites, Mara's first line, and the collapsible Visual Novel controls. Rowan is the player character.
 
 ### Story arc
 
@@ -28,6 +28,6 @@ The seed includes the platform, waiting room, signal box, and marsh edge, each w
 
 ## Play it
 
-Install and start the app using the [README](https://github.com/guswadsworth12/Lost-Tale-Engine#readme). On a fresh data directory, choose **Start a story**, select **Hollowmere Station**, and play as **Rowan Hale**. You can add Mara, Tavi, and the hooded passenger to the scene. A configured text model is needed for new AI replies; the bundled world, cast, opening lines, and art are available locally.
+Follow [Quick Start](https://github.com/guswadsworth12/Lost-Tale-Engine/wiki/Quick-Start). A configured text model is needed for new AI replies; the bundled world, cast, opening lines, and art are available locally.
 
 The story and images use original project art. See the [Hollowmere art credits](https://github.com/guswadsworth12/Lost-Tale-Engine/blob/master/seed/hollowmere/CREDITS.md).
